@@ -1,0 +1,4 @@
+[2026-07-02 23:01:16] TARGET: google.com -> AKTIF, bos! Celah bisa dicari.
+[2026-07-02 23:31:31] TARGET: google.com -> AKTIF, bos! Celah bisa dicari.
+[2026-07-02 23:57:09] [SCANNER] TARGET: google.com -> TERBUKA PORT: [53, 80]
+[2026-07-03 00:03:27] [SUBDOMAIN] INDUK: google.com -> ANAK AKTIF: [www.google.com (142.251.150.119), drive.google.com (64.233.170.113), mail.google.com (172.217.194.18), blog.google.com (172.217.194.191), docs.google.com (142.251.12.100), news.google.com (172.253.118.101), admin.google.com (74.125.200.139), maps.google.com (172.217.70.139), ns1.google.com (216.239.32.10), api.google.com (172.217.194.105)]
